@@ -4,7 +4,7 @@
 <style>
 svg{--ink:#172334;--muted:#53677a;--accent:#075e9e;--bright:#008c79;--line:#a4c1cf;--dim:#d4e5eb;--highlight:#1ca88b;--gold:#976408}
 text{font-family:ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace;fill:var(--ink)}
-.body{font-size:19px;font-weight:500}.small{font-size:16px;fill:var(--muted)}.micro{font-size:13px;letter-spacing:1.1px;fill:var(--muted)}.heading{font-size:27px;font-weight:800;letter-spacing:.1px}.index{font-size:17px;fill:var(--bright);font-weight:bold}.label{font-size:21px;font-weight:800;fill:var(--accent)}.stat{font-size:54px;font-weight:800;fill:var(--accent)}.accent{fill:var(--bright);font-weight:bold;font-size:20px}.rule{stroke:var(--line);stroke-width:1.25;fill:none}.trace{stroke:var(--bright);stroke-width:2;fill:none}.fine{stroke:var(--line);stroke-width:1;fill:none;stroke-dasharray:3 6}.pixel{fill:var(--accent);animation:pixel 5s ease-in-out infinite}.shield{fill:none;stroke:var(--accent);stroke-width:3;stroke-linejoin:round}.shieldInner{fill:none;stroke:var(--bright);stroke-width:2;stroke-linejoin:round}.node{fill:var(--bright)}.soft{fill:var(--dim)}.pulse{fill:var(--highlight);animation:pulse 2.9s ease-in-out infinite}.sweep{fill:var(--bright);animation:sweep 4.2s ease-in-out infinite}.packet{fill:var(--highlight);animation:packet 3.8s linear infinite}.verify{stroke:var(--bright);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;fill:none;stroke-dasharray:32;animation:verify 4s ease infinite}.meter{fill:var(--bright);animation:meter 3s ease-in-out infinite;transform-box:fill-box;transform-origin:left center}.heat0{fill:var(--dim)}.heat1{fill:#b2dcd4}.heat2{fill:#79c8b8}.heat3{fill:#36a68e}.heat4{fill:#06775f}.heat5{fill:#03594d}.heat6{fill:#004639}.activity{animation:pulse 4s ease-in-out infinite}.glint{animation:pulse 5s ease infinite}.chip{stroke:var(--line);stroke-width:1.4;fill:none;stroke-linejoin:round}.footer{fill:var(--accent);font-size:25px;font-weight:800}.icon{fill:none;stroke:var(--bright);stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round}
+.body{font-size:19px;font-weight:500}.small{font-size:16px;fill:var(--muted)}.micro{font-size:13px;letter-spacing:1.1px;fill:var(--muted)}.heading{font-size:27px;font-weight:800;letter-spacing:.1px}.index{font-size:17px;fill:var(--bright);font-weight:bold}.label{font-size:21px;font-weight:800;fill:var(--accent)}.stat{font-size:54px;font-weight:800;fill:var(--accent)}.accent{fill:var(--bright);font-weight:bold;font-size:20px}.rule{stroke:var(--line);stroke-width:1.25;fill:none}.trace{stroke:var(--bright);stroke-width:2;fill:none}.fine{stroke:var(--line);stroke-width:1;fill:none;stroke-dasharray:3 6}.pixel{fill:var(--accent);animation:pixel 5s ease-in-out infinite}.shield{fill:none;stroke:var(--accent);stroke-width:3;stroke-linejoin:round}.shieldInner{fill:none;stroke:var(--bright);stroke-width:2;stroke-linejoin:round}.node{fill:var(--bright)}.domainMotion{fill:var(--bright);animation:pulse 3.8s ease-in-out infinite}.soft{fill:var(--dim)}.pulse{fill:var(--highlight);animation:pulse 2.9s ease-in-out infinite}.sweep{fill:var(--bright);animation:sweep 4.2s ease-in-out infinite}.packet{fill:var(--highlight);animation:packet 3.8s linear infinite}.verify{stroke:var(--bright);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;fill:none;stroke-dasharray:32;animation:verify 4s ease infinite}.meter{fill:var(--bright);animation:meter 3s ease-in-out infinite;transform-box:fill-box;transform-origin:left center}.heat0{fill:var(--dim)}.heat1{fill:#b2dcd4}.heat2{fill:#79c8b8}.heat3{fill:#36a68e}.heat4{fill:#06775f}.heat5{fill:#03594d}.heat6{fill:#004639}.activity{animation:pulse 4s ease-in-out infinite}.glint{animation:pulse 5s ease infinite}.chip{stroke:var(--line);stroke-width:1.4;fill:none;stroke-linejoin:round}.footer{fill:var(--accent);font-size:25px;font-weight:800}.icon{fill:none;stroke:var(--bright);stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round}
 @keyframes pixel{0%,70%,100%{opacity:1}35%{opacity:.61}}@keyframes pulse{0%,100%{opacity:.9}50%{opacity:.48}}@keyframes sweep{0%,100%{transform:translateY(0);opacity:0}20%,75%{opacity:.9}85%{transform:translateY(83px);opacity:0}}@keyframes packet{from{transform:translateX(0);opacity:0}15%,80%{opacity:1}to{transform:translateX(335px);opacity:0}}@keyframes verify{0%{stroke-dashoffset:32}25%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:-32}}@keyframes meter{0%,100%{transform:scaleX(.7)}50%{transform:scaleX(1)}}
 @media(prefers-color-scheme:dark){svg{--ink:#e2effa;--muted:#a6b9c8;--accent:#5cb8ff;--bright:#45d1b2;--line:#456574;--dim:#243b43;--highlight:#70e5cf;--gold:#f4be60}.heat0{fill:#243b43}.heat1{fill:#245847}.heat2{fill:#29795c}.heat3{fill:#32a77b}.heat4{fill:#4bd7a2}.heat5{fill:#7aeac4}.heat6{fill:#abf9db}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}.sweep,.packet{display:none}.verify{stroke-dashoffset:0}}
@@ -244,37 +244,37 @@ text{font-family:ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace;
 <text x="26" y="502" class="index" >01</text>
 <text x="74" y="502" class="heading" >Engineering domains</text>
 <path d="M26 518H694" class="rule" />
-<rect x="28" y="543" width="6" height="69" class="node" />
+<rect x="28" y="543" width="6" height="69" class="domainMotion" />
 <text x="46" y="563" class="label" >SUPPLY CHAIN</text>
 <text x="46" y="591" class="small" >Dependencies, SBOMs and</text>
 <text x="46" y="613" class="small" >container reference policies.</text>
 <text x="338" y="563" class="micro" text-anchor="end">01</text>
 <path d="M46 627H340" class="fine" />
-<rect x="371" y="543" width="6" height="69" class="node" />
+<rect x="371" y="543" width="6" height="69" class="domainMotion" />
 <text x="389" y="563" class="label" >REPOSITORY / CI</text>
 <text x="389" y="591" class="small" >Authorized workflow and</text>
 <text x="389" y="613" class="small" >configuration review.</text>
 <text x="681" y="563" class="micro" text-anchor="end">02</text>
 <path d="M389 627H683" class="fine" />
-<rect x="28" y="651" width="6" height="69" class="node" />
+<rect x="28" y="651" width="6" height="69" class="domainMotion" />
 <text x="46" y="671" class="label" >DATA INTEGRITY</text>
 <text x="46" y="699" class="small" >Backup inventories and</text>
 <text x="46" y="721" class="small" >configuration differences.</text>
 <text x="338" y="671" class="micro" text-anchor="end">03</text>
 <path d="M46 735H340" class="fine" />
-<rect x="371" y="651" width="6" height="69" class="node" />
+<rect x="371" y="651" width="6" height="69" class="domainMotion" />
 <text x="389" y="671" class="label" >AUTOMATION</text>
 <text x="389" y="699" class="small" >Reproducible Python tools</text>
 <text x="389" y="721" class="small" >for defensive review.</text>
 <text x="681" y="671" class="micro" text-anchor="end">04</text>
 <path d="M389 735H683" class="fine" />
-<rect x="28" y="759" width="6" height="69" class="node" />
+<rect x="28" y="759" width="6" height="69" class="domainMotion" />
 <text x="46" y="779" class="label" >EDUCATION</text>
 <text x="46" y="807" class="small" >Safe examples, documentation</text>
 <text x="46" y="829" class="small" >and explicit limitations.</text>
 <text x="338" y="779" class="micro" text-anchor="end">05</text>
 <path d="M46 843H340" class="fine" />
-<rect x="371" y="759" width="6" height="69" class="node" />
+<rect x="371" y="759" width="6" height="69" class="domainMotion" />
 <text x="389" y="779" class="label" >AUTHORIZED SCOPE</text>
 <text x="389" y="807" class="small" >Supplied artifacts only.</text>
 <text x="389" y="829" class="small" >No unsolicited scanning.</text>
@@ -288,7 +288,7 @@ text{font-family:ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace;
 <circle cx="37" cy="986" r="7" class="node"/>
 <path d="M50 986H255" class="trace" />
 <text x="255" y="936" class="label" >VERIFY</text>
-<text x="255" y="961" class="small" >Check rules and evidence</text>
+<text x="255" y="961" class="small" >Check rules &amp; evidence</text>
 <circle cx="264" cy="986" r="7" class="node"/>
 <path d="M277 986H482" class="trace" />
 <text x="482" y="936" class="label" >DOCUMENT</text>
