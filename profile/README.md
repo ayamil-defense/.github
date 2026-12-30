@@ -1,42 +1,40 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ayamil-defense/.github/main/profile/assets/ayamil-defense.svg" alt="Ayamil Defense — defensive security engineering" width="100%">
+</p>
+
 # Ayamil Defense
 
-**Defensive security engineering · Practical, auditable Python tooling**
+**Defensive security engineering. Built around evidence and trust.**
 
-Ayamil Defense is the defensive engineering initiative of [Ayamil Coders](https://ayamilcoders.com/ayamil-defense). We publish narrowly scoped utilities for reviewing authorized local artifacts, improving repository hygiene and making engineering decisions easier to verify.
+Ayamil Defense is the cybersecurity and defensive engineering initiative of **Ayamil Coders**. We develop practical utilities and documented approaches that support software integrity, configuration review and more reliable engineering workflows.
 
-[Official organization page](https://ayamilcoders.com/ayamil-defense) · [Developer profile](https://github.com/ayamilcodersdev) · [Contact Ayamil Coders](https://ayamilcoders.com/contact)
+[Official Ayamil Defense page](https://ayamilcoders.com/ayamil-defense) · [Ayamil Coders](https://ayamilcoders.com/) · [Contact](https://ayamilcoders.com/contact)
 
----
+## Areas of focus
 
-## Public engineering toolkit
-
-| Repository | What it reviews |
+| Discipline | Purpose |
 | :--- | :--- |
-| [Python Dependency Lock Audit](https://github.com/ayamil-defense/python-dependency-lock-audit) | Declared dependency constraints and lock-file hygiene |
-| [Workflow Policy Audit](https://github.com/ayamil-defense/workflow-policy-audit) | GitHub Actions workflow configuration and defensive CI policy |
-| [SBOM Inventory Diff](https://github.com/ayamil-defense/sbom-inventory-diff) | Inventory differences between supplied software bill of materials documents |
-| [Backup Integrity Verifier](https://github.com/ayamil-defense/backup-integrity-verifier) | Expected and candidate backup inventories for recovery review |
-| [OCI Container Reference Audit](https://github.com/ayamil-defense/oci-container-reference-audit) | Container image reference syntax and declared digest policy |
-| [JSON Config Drift Audit](https://github.com/ayamil-defense/json-config-drift-audit) | Structural JSON differences, with aggregate reporting by default |
+| **Software supply chain** | Review declared dependencies, component inventories and container image reference policies. |
+| **Repository and CI hygiene** | Identify configuration and workflow issues in authorized local artifacts. |
+| **Data and backup integrity** | Compare inventories and configuration structures to support reliable recovery and review. |
+| **Defensive automation** | Develop narrowly scoped, reproducible Python utilities that reduce manual review effort. |
+| **Security education** | Document safe examples, limitations and engineering practices that help developers understand defensive review. |
 
-## Design principles
+## About this GitHub organization
 
-- **Local-first:** work against explicitly supplied files and repositories you are authorized to review.
-- **Minimal access:** avoid unnecessary credentials, external scanning or automated remediation.
-- **Reproducible:** document inputs, examples, exit behavior, and the limitations of each utility.
-- **Verifiable:** maintain automated tests and review results before changes reach a production system.
+Our public repositories contain defensive software utilities, technical documentation, examples and tests. They are designed to assist authorized review of supplied files and engineering artifacts, rather than conduct unsolicited external scanning or automated remediation.
 
-These tools assist engineering review. They are not security certifications, penetration-testing services, or substitutes for an independent assessment. Check each repository's README, tests and applicable license terms before reuse.
+## Our principles
 
-## Getting started
+- **Local-first:** minimize unnecessary access, network activity and collection of sensitive information.
+- **Evidence-led:** make findings traceable to the supplied data and clearly communicate limitations.
+- **Reproducible:** use documented inputs, explicit behavior and meaningful automated tests.
+- **Responsible:** keep security engineering within authorized, defensive contexts.
 
-1. Select the repository relevant to the artifact you want to review.
-2. Read its documentation and try the included synthetic examples.
-3. Use only authorized local inputs and interpret results against your own requirements.
-4. Report reproducible defects through the appropriate repository, omitting secrets or private records.
+The tools are engineering aids, not certifications or substitutes for an independent security assessment.
 
 ---
 
-**Ayamil Defense** · Defensive software engineering at Ayamil Coders · Pakistan
+*Ayamil Defense · Defensive engineering at Ayamil Coders · Pakistan*
 
-[Company website](https://ayamilcoders.com/) · [LinkedIn](https://www.linkedin.com/company/ayamilcoders/)
+[Developer profile](https://github.com/ayamilcodersdev) · [Company website](https://ayamilcoders.com/) · [LinkedIn](https://www.linkedin.com/company/ayamilcoders/)
