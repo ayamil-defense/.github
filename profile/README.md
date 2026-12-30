@@ -12,6 +12,10 @@ Ayamil Defense is the cybersecurity and defensive engineering initiative of **Ay
 
 ## Areas of focus
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ayamil-defense/.github/main/profile/assets/engineering-process.svg" alt="Animated defensive workflow: observe, verify and document" width="100%">
+</p>
+
 | Discipline | Purpose |
 | :--- | :--- |
 | **Software supply chain** | Review declared dependencies, component inventories and container image reference policies. |
@@ -24,6 +28,14 @@ Ayamil Defense is the cybersecurity and defensive engineering initiative of **Ay
 
 Our public repositories contain defensive software utilities, technical documentation, examples and tests. They are designed to assist authorized review of supplied files and engineering artifacts, rather than conduct unsolicited external scanning or automated remediation.
 
+## Engineering activity
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ayamil-defense/.github/main/profile/assets/public-activity.svg" alt="47 recorded commits across six selected public repositories, 12 active days out of 14, 17–30 December 2026 UTC" width="100%">
+</p>
+
+*Source: GitHub commit history of six selected public defensive-tool repositories. Daily UTC counts, 17–30 December 2026; 30 December is partial. This is a dated, animated activity snapshot, not the full GitHub contribution calendar.*
+
 ## Our principles
 
 - **Local-first:** minimize unnecessary access, network activity and collection of sensitive information.
@@ -32,6 +44,10 @@ Our public repositories contain defensive software utilities, technical document
 - **Responsible:** keep security engineering within authorized, defensive contexts.
 
 The tools are engineering aids, not certifications or substitutes for an independent security assessment.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ayamil-defense/.github/main/profile/assets/closing-motion.svg" alt="Ayamil Defense: observe, verify, protect" width="100%">
+</p>
 
 ---
 
