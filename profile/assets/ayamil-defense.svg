@@ -36,7 +36,7 @@
 <path d="M829 100L899 127v62c0 39-30 70-70 93-40-23-70-54-70-93v-62Z" fill="url(#shield)" stroke="#91efe3" stroke-width="2.2"/>
 <path d="M829 114L886 136v53c0 32-23 58-57 79-34-21-57-47-57-79v-53Z" fill="none" stroke="#6bc7c5" opacity=".45"/>
 <path d="M802 189l19 19 36-39" fill="none" stroke="#a5f9e9" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-<g fill="none" stroke="#e1b66d" stroke-width="1.6"><path d="M608 78h28m-14-14v28M1039 291h28m-14-14v28"/></g>
+<g fill="none" stroke="#e1b66d" stroke-width="1.6"><path d="M608 49h28m-14-14v28M1039 334h28m-14-14v28"/></g>
 <g font-family="monospace" fill="#b9d9dd" font-size="13" letter-spacing="1"><text x="580" y="85">INPUT</text><text x="1015" y="85">REVIEW</text><text x="580" y="300">POLICY</text><text x="1000" y="300">VERIFY</text></g>
 <path d="M1078 33h14v15M1078 352h14v-15" fill="none" stroke="#7ad9cc" stroke-width="2" opacity=".8"/>
 </g><rect x=".75" y=".75" width="1118.5" height="384.5" rx="22" fill="none" stroke="#497781" stroke-opacity=".8" stroke-width="1.5"/>
