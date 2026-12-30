@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="386" viewBox="0 0 1120 386" role="img" aria-labelledby="title desc">
+<title id="title">AYAMIL Defense — Defensive security engineering</title><desc id="desc">A dark technical diagram showing an integrity shield, protective boundaries and animated verification signals. Decorative, not live security monitoring.</desc>
+<defs>
+ <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101721"/><stop offset=".55" stop-color="#0a111c"/><stop offset="1" stop-color="#172c34"/></linearGradient>
+ <radialGradient id="aura"><stop stop-color="#20c3c7" stop-opacity=".18"/><stop offset="1" stop-color="#20c3c7" stop-opacity="0"/></radialGradient>
+ <linearGradient id="shield" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#254451"/><stop offset="1" stop-color="#0d2029"/></linearGradient>
+ <linearGradient id="scan"><stop stop-color="#66f3e1" stop-opacity="0"/><stop offset="1" stop-color="#66f3e1" stop-opacity=".28"/></linearGradient>
+ <pattern id="mesh" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" stroke="#74a6b1" stroke-opacity=".09" fill="none"/></pattern>
+ <clipPath id="clip"><rect width="1120" height="386" rx="22"/></clipPath>
+</defs>
+<style>
+.radar{transform-origin:829px 187px;animation:orbit 12s linear infinite}.pulse{animation:ping 4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}.pulseB{animation:ping 4s 1.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}.ring{stroke-dasharray:25 640;animation:track 8s linear infinite}.trace{stroke-dasharray:11 70;animation:wire 3s linear infinite}
+@keyframes orbit{to{transform:rotate(360deg)}}@keyframes ping{0%,100%{opacity:.65;transform:scale(.9)}50%{opacity:1;transform:scale(1.15)}}@keyframes track{to{stroke-dashoffset:-665}}@keyframes wire{to{stroke-dashoffset:-81}}
+@media(prefers-reduced-motion:reduce){.radar,.pulse,.pulseB,.ring,.trace{animation:none}}
+</style>
+<g clip-path="url(#clip)">
+<rect width="1120" height="386" fill="url(#base)"/><rect width="1120" height="386" fill="url(#mesh)"/><ellipse cx="829" cy="187" rx="330" ry="256" fill="url(#aura)"/>
+<path d="M0 0H12V386H0Z" fill="#63dcd2"/><path d="M571 0L515 386M579 0L523 386" stroke="#54828c" stroke-opacity=".27"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<rect x="48" y="42" width="40" height="4" rx="2" fill="#6ae1d9"/><text x="102" y="49" fill="#b1d9da" font-family="monospace" font-size="15" letter-spacing="3">AYAMIL CODERS / SECURITY</text>
+<text x="46" y="130" fill="#f5f9ff" font-size="67" font-weight="700" letter-spacing="-2">Ayamil</text><text x="46" y="193" fill="#83eadf" font-size="65" font-weight="700" letter-spacing="-2">Defense</text>
+<text x="49" y="247" fill="#e1e9ef" font-size="25">Defensive security engineering.</text><text x="49" y="278" fill="#e1e9ef" font-size="25">Built around evidence and trust.</text>
+<path d="M49 309H493" stroke="#75a7ad" stroke-opacity=".45"/>
+<text x="49" y="341" fill="#b5cacf" font-family="monospace" font-size="14" letter-spacing="1.3">AUDIT / INTEGRITY / ASSURANCE</text>
+</g>
+<g fill="none" stroke="#81c5cb">
+<circle cx="829" cy="187" r="153" opacity=".22" stroke-dasharray="2 8"/><circle cx="829" cy="187" r="127" opacity=".36"/><circle cx="829" cy="187" r="106" opacity=".26" stroke-dasharray="5 10"/>
+<circle cx="829" cy="187" r="106" stroke="#88f5df" stroke-width="3" class="ring"/>
+<path d="M829 27v26m0 268v26M669 187h26m268 0h26M716 74l18 18m190 190 18 18M716 300l18-18M924 92l18-18" stroke-opacity=".6"/>
+<g class="radar"><path d="M829 187L829 60A127 127 0 0 1 900 82Z" fill="url(#scan)" stroke="none"/><path d="M829 187L900 82" stroke="#5ce0d2" stroke-width="1.5" stroke-opacity=".8"/></g>
+<path d="M697 119h-52l-23-23h-38M961 119h49l22-23h41M696 254h-51l-23 23h-38M962 254h48l22 23h41" stroke-opacity=".42"/>
+<path d="M697 119h-52l-23-23h-38M961 254h48l22 23h41" stroke="#95f4e4" stroke-width="2.2" class="trace"/>
+<g fill="#7de9dc"><circle cx="697" cy="119" r="4" class="pulse"/><circle cx="961" cy="119" r="4"/><circle cx="696" cy="254" r="4"/><circle cx="962" cy="254" r="4" class="pulseB"/></g>
+</g>
+<!-- abstract integrity emblem -->
+<path d="M829 100L899 127v62c0 39-30 70-70 93-40-23-70-54-70-93v-62Z" fill="url(#shield)" stroke="#91efe3" stroke-width="2.2"/>
+<path d="M829 114L886 136v53c0 32-23 58-57 79-34-21-57-47-57-79v-53Z" fill="none" stroke="#6bc7c5" opacity=".45"/>
+<path d="M802 189l19 19 36-39" fill="none" stroke="#a5f9e9" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="none" stroke="#e1b66d" stroke-width="1.6"><path d="M608 78h28m-14-14v28M1039 291h28m-14-14v28"/></g>
+<g font-family="monospace" fill="#b9d9dd" font-size="13" letter-spacing="1"><text x="580" y="85">INPUT</text><text x="1015" y="85">REVIEW</text><text x="580" y="300">POLICY</text><text x="1000" y="300">VERIFY</text></g>
+<path d="M1078 33h14v15M1078 352h14v-15" fill="none" stroke="#7ad9cc" stroke-width="2" opacity=".8"/>
+</g><rect x=".75" y=".75" width="1118.5" height="384.5" rx="22" fill="none" stroke="#497781" stroke-opacity=".8" stroke-width="1.5"/>
+</svg>
