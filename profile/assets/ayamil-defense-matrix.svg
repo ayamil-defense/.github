@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="1932" viewBox="0 0 720 1932" role="img" aria-labelledby="title desc">
-<title id="title">Ayamil Defense — defensive engineering, integrity, audit and verification; activity snapshot 19 December 2026–1 January 2027 UTC (72 commits)</title>
-<desc id="desc">Transparent animated profile for the defensive cybersecurity initiative of Ayamil Coders. Scope includes software supply-chain review, local repository and CI hygiene, backup integrity, configuration review, defensive automation, and education. The nine selected public tool repositories' activity snapshot covers 19 December 2026–1 January 2027 UTC, 72 commits and 13 active days; 1 January partial. Local-first, evidence-led, reproducible and responsible principles. Tools support authorized review, not security certification.</desc>
+<title id="title">Ayamil Defense — defensive engineering, integrity, audit and verification; activity snapshot 20 December 2026–2 January 2027 UTC (80 commits)</title>
+<desc id="desc">Transparent animated profile for the defensive cybersecurity initiative of Ayamil Coders. Scope includes software supply-chain review, local repository and CI hygiene, backup integrity, configuration review, defensive automation, and education. The nine selected public tool repositories' activity snapshot covers 20 December 2026–2 January 2027 UTC, 80 commits and 13 active days; 2 January partial. Local-first, evidence-led, reproducible and responsible principles. Tools support authorized review, not security certification.</desc>
 <style>
 svg{--ink:#172334;--muted:#53677a;--accent:#075e9e;--bright:#008c79;--line:#a4c1cf;--dim:#d4e5eb;--highlight:#1ca88b;--gold:#976408}
 text{font-family:ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace;fill:var(--ink)}
@@ -300,55 +300,55 @@ text{font-family:ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace;
 <text x="26" y="1091" class="index" >03</text>
 <text x="74" y="1091" class="heading" >Public engineering activity</text>
 <path d="M26 1107H694" class="rule" />
-<text x="28" y="1160" class="stat" >72</text>
+<text x="28" y="1160" class="stat" >80</text>
 <text x="158" y="1160" class="stat" >13 / 14</text>
 <text x="461" y="1160" class="stat" >9</text>
 <text x="28" y="1184" class="micro" >COMMITS</text>
 <text x="158" y="1184" class="micro" >ACTIVE DAYS</text>
 <text x="461" y="1184" class="micro" >PUBLIC REPOS</text>
-<rect x="29" y="1211" width="38" height="36" class="heat1 activity" rx="4" style="animation-delay:0s"/>
-<text x="48" y="1235" class="micro" text-anchor="middle" style="fill:var(--ink);font-size:15px;font-weight:700">1</text>
-<text x="48" y="1267" class="micro" text-anchor="middle">19</text>
-<rect x="76" y="1211" width="38" height="36" class="heat0 activity" rx="4" style="animation-delay:0.17s"/>
-<text x="95" y="1235" class="micro" text-anchor="middle" style="fill:var(--ink);font-size:15px;font-weight:700">0</text>
-<text x="95" y="1267" class="micro" text-anchor="middle">20</text>
-<rect x="123" y="1211" width="38" height="36" class="heat1 activity" rx="4" style="animation-delay:0.34s"/>
-<text x="142" y="1235" class="micro" text-anchor="middle" style="fill:var(--ink);font-size:15px;font-weight:700">1</text>
-<text x="142" y="1267" class="micro" text-anchor="middle">21</text>
-<rect x="170" y="1211" width="38" height="36" class="heat3 activity" rx="4" style="animation-delay:0.51s"/>
-<text x="189" y="1235" class="heatNumber" text-anchor="middle">3</text>
-<text x="189" y="1267" class="micro" text-anchor="middle">22</text>
-<rect x="217" y="1211" width="38" height="36" class="heat2 activity" rx="4" style="animation-delay:0.68s"/>
-<text x="236" y="1235" class="micro" text-anchor="middle" style="fill:var(--ink);font-size:15px;font-weight:700">2</text>
-<text x="236" y="1267" class="micro" text-anchor="middle">23</text>
-<rect x="264" y="1211" width="38" height="36" class="heat3 activity" rx="4" style="animation-delay:0.8500000000000001s"/>
-<text x="283" y="1235" class="heatNumber" text-anchor="middle">3</text>
-<text x="283" y="1267" class="micro" text-anchor="middle">24</text>
-<rect x="311" y="1211" width="38" height="36" class="heat4 activity" rx="4" style="animation-delay:1.02s"/>
-<text x="330" y="1235" class="heatNumber" text-anchor="middle">4</text>
-<text x="330" y="1267" class="micro" text-anchor="middle">25</text>
-<rect x="358" y="1211" width="38" height="36" class="heat5 activity" rx="4" style="animation-delay:1.1900000000000002s"/>
-<text x="377" y="1235" class="heatNumber" text-anchor="middle">5</text>
-<text x="377" y="1267" class="micro" text-anchor="middle">26</text>
-<rect x="405" y="1211" width="38" height="36" class="heat4 activity" rx="4" style="animation-delay:1.36s"/>
-<text x="424" y="1235" class="heatNumber" text-anchor="middle">4</text>
-<text x="424" y="1267" class="micro" text-anchor="middle">27</text>
+<rect x="29" y="1211" width="38" height="36" class="heat0 activity" rx="4" style="animation-delay:0s"/>
+<text x="48" y="1235" class="micro" text-anchor="middle" style="fill:var(--ink);font-size:15px;font-weight:700">0</text>
+<text x="48" y="1267" class="micro" text-anchor="middle">20</text>
+<rect x="76" y="1211" width="38" height="36" class="heat1 activity" rx="4" style="animation-delay:0.17s"/>
+<text x="95" y="1235" class="micro" text-anchor="middle" style="fill:var(--ink);font-size:15px;font-weight:700">1</text>
+<text x="95" y="1267" class="micro" text-anchor="middle">21</text>
+<rect x="123" y="1211" width="38" height="36" class="heat3 activity" rx="4" style="animation-delay:0.34s"/>
+<text x="142" y="1235" class="heatNumber" text-anchor="middle">3</text>
+<text x="142" y="1267" class="micro" text-anchor="middle">22</text>
+<rect x="170" y="1211" width="38" height="36" class="heat2 activity" rx="4" style="animation-delay:0.51s"/>
+<text x="189" y="1235" class="micro" text-anchor="middle" style="fill:var(--ink);font-size:15px;font-weight:700">2</text>
+<text x="189" y="1267" class="micro" text-anchor="middle">23</text>
+<rect x="217" y="1211" width="38" height="36" class="heat3 activity" rx="4" style="animation-delay:0.68s"/>
+<text x="236" y="1235" class="heatNumber" text-anchor="middle">3</text>
+<text x="236" y="1267" class="micro" text-anchor="middle">24</text>
+<rect x="264" y="1211" width="38" height="36" class="heat4 activity" rx="4" style="animation-delay:0.8500000000000001s"/>
+<text x="283" y="1235" class="heatNumber" text-anchor="middle">4</text>
+<text x="283" y="1267" class="micro" text-anchor="middle">25</text>
+<rect x="311" y="1211" width="38" height="36" class="heat5 activity" rx="4" style="animation-delay:1.02s"/>
+<text x="330" y="1235" class="heatNumber" text-anchor="middle">5</text>
+<text x="330" y="1267" class="micro" text-anchor="middle">26</text>
+<rect x="358" y="1211" width="38" height="36" class="heat4 activity" rx="4" style="animation-delay:1.1900000000000002s"/>
+<text x="377" y="1235" class="heatNumber" text-anchor="middle">4</text>
+<text x="377" y="1267" class="micro" text-anchor="middle">27</text>
+<rect x="405" y="1211" width="38" height="36" class="heat6 activity" rx="4" style="animation-delay:1.36s"/>
+<text x="424" y="1235" class="heatNumber" text-anchor="middle">7</text>
+<text x="424" y="1267" class="micro" text-anchor="middle">28</text>
 <rect x="452" y="1211" width="38" height="36" class="heat6 activity" rx="4" style="animation-delay:1.53s"/>
 <text x="471" y="1235" class="heatNumber" text-anchor="middle">7</text>
-<text x="471" y="1267" class="micro" text-anchor="middle">28</text>
+<text x="471" y="1267" class="micro" text-anchor="middle">29</text>
 <rect x="499" y="1211" width="38" height="36" class="heat6 activity" rx="4" style="animation-delay:1.7000000000000002s"/>
-<text x="518" y="1235" class="heatNumber" text-anchor="middle">7</text>
-<text x="518" y="1267" class="micro" text-anchor="middle">29</text>
+<text x="518" y="1235" class="heatNumber" text-anchor="middle">15</text>
+<text x="518" y="1267" class="micro" text-anchor="middle">30</text>
 <rect x="546" y="1211" width="38" height="36" class="heat6 activity" rx="4" style="animation-delay:1.87s"/>
-<text x="565" y="1235" class="heatNumber" text-anchor="middle">15</text>
-<text x="565" y="1267" class="micro" text-anchor="middle">30</text>
+<text x="565" y="1235" class="heatNumber" text-anchor="middle">9</text>
+<text x="565" y="1267" class="micro" text-anchor="middle">31</text>
 <rect x="593" y="1211" width="38" height="36" class="heat6 activity" rx="4" style="animation-delay:2.04s"/>
-<text x="612" y="1235" class="heatNumber" text-anchor="middle">9</text>
-<text x="612" y="1267" class="micro" text-anchor="middle">31</text>
+<text x="612" y="1235" class="heatNumber" text-anchor="middle">11</text>
+<text x="612" y="1267" class="micro" text-anchor="middle">1</text>
 <rect x="640" y="1211" width="38" height="36" class="heat6 activity" rx="4" style="animation-delay:2.21s"/>
-<text x="659" y="1235" class="heatNumber" text-anchor="middle">11</text>
-<text x="659" y="1267" class="micro" text-anchor="middle">1</text>
-<text x="28" y="1299" class="micro" >19 DEC 2026–1 JAN 2027 UTC  •  1 JAN PARTIAL</text>
+<text x="659" y="1235" class="heatNumber" text-anchor="middle">9</text>
+<text x="659" y="1267" class="micro" text-anchor="middle">2</text>
+<text x="28" y="1299" class="micro" >20 DEC 2026–2 JAN 2027 UTC  •  2 JAN PARTIAL</text>
 <text x="28" y="1326" class="small" >Dated GitHub commit snapshot, not the full</text>
 <text x="28" y="1347" class="small" >GitHub contribution calendar.</text>
 <text x="26" y="1411" class="index" >04</text>
